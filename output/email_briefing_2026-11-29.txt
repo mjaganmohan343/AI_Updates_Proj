@@ -1,0 +1,13 @@
+Target Tone: Crisp, executive, highly informative.
+
+- Top Headline of the Day (General AI): [Meta's Muse Black Friday Agent Trials Exposed Regulatory & Retail Friction] Meta’s commercial agent deployment via Muse highlights severe ecosystem friction, as major retailers demand explicit gatekeeping approval and transaction limits surge past $10,000 per user on Stripe.
+- Top Headline of the Day (Semiconductor/VLSI AI): [TSMC Hits Version 0.9 PDK for A14 Node as Industry Leapfrogs A16] Taiwan Semiconductor Manufacturing has delivered its v0.9 Process Design Kit (PDK) for the 1.4nm (A14) node, driving heavy fabless migration directly past A16 toward 2028 high-volume production.
+- Key Performance & Architecture Highlights:
+  * [Highlight 1: Model/Software metric, e.g. SWE-bench, context window, token efficiency] Multi-step agentic workflows on Black Friday drove transaction sizes exceeding $10,000 USD via Stripe, demonstrating high autonomous purchasing capability but sparking urgent demands for safety frameworks.
+  * [Highlight 2: Hardware/PPA metric, e.g. GAAFET, BSPDN, TOPS/Watt, frequency delta] TSMC A14 (1.4nm) v0.9 PDK deployment unlocks next-generation Gate-All-Around (GAA) nanosheet scaling, targeting sub-0.5V Vdd scaling and record-breaking TOPS/W efficiency for 2028 silicon.
+  * [Highlight 3: Packaging & Interconnect metric, e.g. HBM3e/4 bandwidth, TB/s, CoWoS pitch] Samsung capitalizes on TSMC capacity constraints, securing advanced packaging and node evaluation slots for Amazon Graviton 6 and Google Axion 3 2nm custom server CPUs.
+  * [Highlight 4: Infrastructure & Capital metric, e.g. funding, power MW, cluster size] Trump administration scheduled to tour TSMC's upcoming Arizona fab groundbreaking on Dec. 4, underscoring intense bipartisan focus on domestic onshoring and high-yield fab capacity.
+  * [Highlight 5: Strategic/Geopolitical shift, e.g. foundry allocation, export restrictions] Mainland Chinese advanced packaging houses are aggressively accelerating indigenous advanced packaging tech to bypass escalating US export controls on high-bandwidth silicon.
+- [Call-to-Action Link]: "Read the full 24-hour detailed technical analysis here -> https://mjaganmohan343.github.io/AI_Updates_Proj/"
+
+Curated by: MJM
