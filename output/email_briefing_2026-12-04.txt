@@ -1,0 +1,13 @@
+Target Tone: Crisp, executive, highly informative.
+
+- Top Headline of the Day (General AI): [OpenAI & Anthropic Face Scrutiny as Growth Stalls and State Hackers Target Frontier Models; 2-sentence punchy analysis]
+- Top Headline of the Day (Semiconductor/VLSI AI): [TSMC Breaks Ground on Arizona Phase with Massive Capital Infusion; 2-sentence punchy analysis]
+- Key Performance & Architecture Highlights:
+  * [Highlight 1: SWE-bench and reasoning test-time compute loops showing higher agentic token efficiencies]
+  * [Highlight 2: GAAFET and BSPDN node transitions projecting lower IR drops and higher TOPS/Watt]
+  * [Highlight 3: HBM3e/4 interposer stacking exceeding 2 TB/s bandwidth limits across advanced CoWoS pitches]
+  * [Highlight 4: TSMC Arizona multi-billion dollar capex scaling domestic fab cluster power past 500 MW]
+  * [Highlight 5: US-Taiwan strategic foundry allocations shifting under mounting export control pressures]
+- [Call-to-Action Link]: "Read the full 24-hour detailed technical analysis here -> https://mjaganmohan343.github.io/AI_Updates_Proj/"
+
+Curated by: MJM
