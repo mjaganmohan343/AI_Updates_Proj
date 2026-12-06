@@ -1,0 +1,13 @@
+Target Tone: Crisp, executive, highly informative.
+
+- Top Headline of the Day (General AI): [AI Crypto Vulnerabilities Trigger National Security Scrutiny] OpenAI and Anthropic reveal that frontier models identified critical weaknesses in internet cryptography, prompting the U.S. NSA to weigh strict research clearances and forcing an accelerated industry-wide migration to post-quantum standards by 2027.
+- Top Headline of the Day (Semiconductor/VLSI AI): [TSMC Expands Arizona Footprint to $365 Billion Amid Extreme Wafer Contention] Amid explosive AI infrastructure scaling, fabless giants like Broadcom and Nvidia are aggressively battling for limited advanced-node capacity, driving massive capital injections into domestic U.S. silicon manufacturing.
+- Key Performance & Architecture Highlights:
+  * [Highlight 1: Model/Software metric, e.g. SWE-bench, context window, token efficiency]: Alibaba’s Qwen4 achieves competitive accounting performance against Claude Sonnet 5.5 at 1/167th of the computational inference cost.
+  * [Highlight 2: Hardware/PPA metric, e.g. GAAFET, BSPDN, TOPS/Watt, frequency delta]: TSMC Arizona expansion targets sub-2nm N2 and A16 angstrom nodes, maximizing TOPS/Watt efficiency for dense hyperscale training clusters.
+  * [Highlight 3: Packaging & Interconnect metric, e.g. HBM3e/4 bandwidth, TB/s, CoWoS pitch]: CoWoS advanced packaging supply remains the primary bottleneck for custom accelerators, requiring multi-terabyte-per-second HBM3e/HBM4 integration.
+  * [Highlight 4: Infrastructure & Capital metric, e.g. funding, power MW, cluster size]: TeraWulf targets a $5 billion bond sale to finance massive datacenter and power infrastructure expansions dedicated to Anthropic's scaling demands.
+  * [Highlight 5: Strategic/Geopolitical shift, e.g. foundry allocation, export restrictions]: High-level foundry diplomacy intensifies as U.S. tech executives demand guaranteed wafer allocations, while academics debate the limits of domestic manufacturing on reducing Taiwan dependency.
+- [Call-to-Action Link]: "Read the full 24-hour detailed technical analysis here -> https://mjaganmohan343.github.io/AI_Updates_Proj/"
+
+Curated by: MJM
