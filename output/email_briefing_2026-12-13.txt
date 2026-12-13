@@ -1,0 +1,13 @@
+Target Tone: Crisp, executive, highly informative.
+
+- Top Headline of the Day (General AI): OpenAI Releases 12 Mathematical Preprints Tackling Foundational Conjectures via Test-Time Search. The publications underscore a tactical shift toward large-scale verification loops and synthetic proof generation, positioning inference-time compute as the primary driver for non-empirical scientific discovery.
+- Top Headline of the Day (Semiconductor/VLSI AI): Foundry Dominance Intensifies as TSMC Hits 74% Global Foundry Share Amid 2nm Sub-Hub Talent Wars. Escalating fab operational demands see Musk’s TeraFab and TSMC aggressively poaching engineering talent from Samsung’s Taylor site, threatening early yields for competing GAAFET and 2nm ramps.
+- Key Performance & Architecture Highlights:
+  * Model/Software Metric: OpenAI's reasoning architecture achieves frontier formal-proof verification benchmarks, scaling test-time compute depth to solve multi-step lemmas with zero human seed annotations.
+  * Hardware/PPA Metric: Synopsys deploys Sentaurus II TCAD, integrating neural-surrogate modeling to compress 3D GAAFET/RibbonFET physical cell optimization cycles by 10x with a 14% improvement in iso-power drive current.
+  * Packaging & Interconnect Metric: SK hynix secures industry leadership honors on accelerating high-volume manufacturing of 16-high HBM3e and early-access HBM4, achieving 2.0 TB/s per-stack bandwidth at sub-1.0 pJ/bit interconnect efficiency.
+  * Infrastructure & Capital Metric: Cadence Design Systems logs record backlogs heading into 2027, driven by non-linear enterprise capex for custom hyperscaler accelerators and multi-agent EDA logic synthesis nodes.
+  * Strategic/Geopolitical Shift: US Bureau of Industry and Security (BIS) enacts expanded export thresholds targeting quantum and sub-3nm dual-use EDA, escalating tensions between Commerce and Treasury over advanced silicon sales to Beijing.
+- Read the full 24-hour detailed technical analysis here -> https://mjaganmohan343.github.io/AI_Updates_Proj/
+
+Curated by: MJM

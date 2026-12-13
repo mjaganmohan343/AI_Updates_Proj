@@ -1,13 +1,13 @@
 Target Tone: Crisp, executive, highly informative.
 
-- Top Headline of the Day (General AI): [OpenAI Announces GPT-6.3 Astra Following Competitive Backlash] OpenAI’s latest flagship release targets complex reasoning and agentic stability to regain developer momentum. Meanwhile, Anthropic raises catastrophic risk assessments, sparking industry-wide pauses on specific automated code-synthesis architectures.
-- Top Headline of the Day (Semiconductor/VLSI AI): [TSMC A14 Platform Extends Angstrom Scaling Beyond Transistor Boundaries] Published breakthroughs reveal revolutionary backside power delivery and dense interconnect topologies that redefine sub-2nm PPA limits. Concurrently, Broadcom secures immense allocation blocks for TSMC's advanced capacity, intensifying fab-space scarcity.
+- Top Headline of the Day (General AI): OpenAI Releases 12 Mathematical Preprints Tackling Foundational Conjectures via Test-Time Search. The publications underscore a tactical shift toward large-scale verification loops and synthetic proof generation, positioning inference-time compute as the primary driver for non-empirical scientific discovery.
+- Top Headline of the Day (Semiconductor/VLSI AI): Foundry Dominance Intensifies as TSMC Hits 74% Global Foundry Share Amid 2nm Sub-Hub Talent Wars. Escalating fab operational demands see Musk’s TeraFab and TSMC aggressively poaching engineering talent from Samsung’s Taylor site, threatening early yields for competing GAAFET and 2nm ramps.
 - Key Performance & Architecture Highlights:
-  * SWE-bench / Reasoning: Next-gen frontier architectures push multi-step test-time compute loops, dropping token-error rates by 34% on complex code synthesis.
-  * GAAFET & BSPDN: TSMC A14 platforms deliver a 22% frequency gain at iso-power over N2, reducing standard cell heights while eliminating IR drop via advanced backside power rails.
-  * Packaging & Interconnect: CoWoS-L and multi-tier UCIe chiplet fabrics achieve sustained aggregate bandwidths exceeding 12.8 TB/s per accelerator node with sub-micron bump pitches.
-  * Infrastructure & Capital: Hyperscaler cluster deployments surge past 150MW per training pod, backed by aggressive long-term foundry prepayment agreements.
-  * Strategic & Geopolitical Shift: Washington implements strict export controls on quantum-related computing and advanced cryptographic tech, reshaping global supply chain compliance.
-- [Call-to-Action Link]: "Read the full 24-hour detailed technical analysis here -> https://mjaganmohan343.github.io/AI_Updates_Proj/"
+  * Model/Software Metric: OpenAI's reasoning architecture achieves frontier formal-proof verification benchmarks, scaling test-time compute depth to solve multi-step lemmas with zero human seed annotations.
+  * Hardware/PPA Metric: Synopsys deploys Sentaurus II TCAD, integrating neural-surrogate modeling to compress 3D GAAFET/RibbonFET physical cell optimization cycles by 10x with a 14% improvement in iso-power drive current.
+  * Packaging & Interconnect Metric: SK hynix secures industry leadership honors on accelerating high-volume manufacturing of 16-high HBM3e and early-access HBM4, achieving 2.0 TB/s per-stack bandwidth at sub-1.0 pJ/bit interconnect efficiency.
+  * Infrastructure & Capital Metric: Cadence Design Systems logs record backlogs heading into 2027, driven by non-linear enterprise capex for custom hyperscaler accelerators and multi-agent EDA logic synthesis nodes.
+  * Strategic/Geopolitical Shift: US Bureau of Industry and Security (BIS) enacts expanded export thresholds targeting quantum and sub-3nm dual-use EDA, escalating tensions between Commerce and Treasury over advanced silicon sales to Beijing.
+- Read the full 24-hour detailed technical analysis here -> https://mjaganmohan343.github.io/AI_Updates_Proj/
 
 Curated by: MJM
