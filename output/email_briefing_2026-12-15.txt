@@ -1,0 +1,13 @@
+Target Tone: Crisp, executive, highly informative.
+
+- Top Headline of the Day (General AI): [Anthropic's Economic Index & Agent Scaling Insights: Anthropic's latest December 2026 data reveals that over 43,000 autonomous AI agents are now operating alongside 5,300 human staff, demonstrating exponential efficiency gains in distributed R&D workflows. Concurrently, rigorous multi-agent scaling confirms that collaborative Claude teams significantly accelerate complex technical research loops.]
+- Top Headline of the Day (Semiconductor/VLSI AI): [LG Innotek's $2.24B AI Semiconductor Substrate Investment: LG Innotek has committed 3 trillion won ($2.24 billion) to scale advanced high-density substrate manufacturing, targeting the severe packaging bottleneck threatening next-generation 3D-IC and chiplet architectures. This massive capital injection mirrors escalating industry demands for ultra-fine-pitch interconnects required by high-bandwidth AI accelerators.]
+- Key Performance & Architecture Highlights:
+  * [Highlight 1: Model/Software metric, e.g. SWE-bench, context window, token efficiency: Anthropic agent teams deployed at scale compress multi-week code synthesis and research verification cycles into hours.]
+  * [Highlight 2: Hardware/PPA metric, e.g. GAAFET, BSPDN, TOPS/Watt, frequency delta: LG Innotek substrate production targets ultra-low signal loss and enhanced thermal dissipation for packages operating above 1.5kW TDP.]
+  * [Highlight 3: Packaging & Interconnect metric, e.g. HBM3e/4 bandwidth, TB/s, CoWoS pitch: TSMC extends dominant foundry positioning with 74% global share while facing unprecedented capex loops for CoWoS and next-gen 2nm packaging lines.]
+  * [Highlight 4: Infrastructure & Capital metric, e.g. funding, power MW, cluster size: Y Combinator-backed Kara secures $8.2M to pioneer ultra-wideband diamond semiconductor technology for extreme thermal thresholds.]
+  * [Highlight 5: Strategic/Geopolitical shift, e.g. foundry allocation, export restrictions: UK Competition and Markets Authority (CMA) orders Meta to open WhatsApp to third-party AI agents, disrupting closed-ecosystem moats.]
+- [Call-to-Action Link]: "Read the full 24-hour detailed technical analysis here -> https://mjaganmohan343.github.io/AI_Updates_Proj/"
+
+Curated by: MJM
