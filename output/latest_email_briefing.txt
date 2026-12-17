@@ -1,13 +1,13 @@
 Target Tone: Crisp, executive, highly informative.
 
-- Top Headline of the Day (General AI): Multi-State Litigation Targets Frontier Labs Over "Ultrahazardous" Risk. A coalition of US states has filed a landmark lawsuit against OpenAI, Anthropic, Meta, and Google, seeking to halt frontier development under strict liability doctrines typically reserved for explosive materials or toxic waste.
-- Top Headline of the Day (Semiconductor/VLSI AI): Texas Solidifies "Silicon Prairie" Dominance with $155B TSMC-Samsung Expansion. TSMC’s $22.6B commitment to Brazos County and Samsung’s $133B total Texas capex signal a massive shift in leading-edge capacity (N2/A16) toward the US domestic corridor.
+- Top Headline of the Day (General AI): [Anthropic Drops 'Claude Conjectures' Catalog] Anthropic has released tens of thousands of autonomous agent-generated biological hypotheses, marking a major milestone in high-throughput scientific discovery. Meanwhile, Meta launched its Muse Realtime Voice and Muse Video 2 architectures, overtaking rival video generation benchmarks.
+- Top Headline of the Day (Semiconductor/VLSI AI): [TSMC & Micron Commit $47.5B to US Fab & Packaging Expansions] TSMC has officially confirmed a $22.6 billion advanced semiconductor manufacturing campus in Texas, paired alongside Micron’s $25 billion advanced packaging facility investment in New York. These domestic builds aim to secure local supply chains for sub-2nm nodes and high-bandwidth memory integration.
 - Key Performance & Architecture Highlights:
-  * [Highlight 1: Model/Software] Meta’s "Muse" agent introduces real-time multimodal reasoning to wearable form factors, utilizing a novel token-budgeting architecture to maintain <100ms latency on edge-cloud hybrid loops.
-  * [Highlight 2: Hardware/PPA] TSMC’s Texas expansion targets the A16 (1.6nm) node, promising a 15-20% speed increase at iso-power and a 1.3x logic density gain via backside power delivery (BSPDN).
-  * [Highlight 3: Packaging & Interconnect] New architectural requirements for automotive chiplets establish a standardized UCIe-based interconnect framework, targeting 10+ year reliability at 5nm and 3nm nodes.
-  * [Highlight 4: Infrastructure & Capital] Samsung’s $133B investment includes three additional fabs in Texas, aiming for a total cluster capacity exceeding 150,000 wpm (wafers per month) by 2028.
-  * [Highlight 5: Strategic/Geopolitical] Market sentiment shifts as Nvidia leads a 4.2% sector rally following signals of potential US-China "cooperation" in the semiconductor supply chain under the incoming administration.
+  * [Highlight 1: Model/Software metric, e.g. SWE-bench, context window, token efficiency] Meta's Muse Video 2 achieves top-tier global AI video generation scores, delivering 30-second high-fidelity clips at an operational cost of $2.40.
+  * [Highlight 2: Hardware/PPA metric, e.g. GAAFET, BSPDN, TOPS/Watt, frequency delta] TSMC's new Texas campus focuses on sub-2nm process nodes, leveraging Gate-All-Around FET (GAAFET) architectures and backside power delivery to maximize TOPS/Watt efficiency.
+  * [Highlight 3: Packaging & Interconnect metric, e.g. HBM3e/4 bandwidth, TB/s, CoWoS pitch] Micron's $25B Oneida County, NY facility establishes domestic high-volume advanced packaging to support HBM3e/4 integration and multi-die chiplet assemblies.
+  * [Highlight 4: Infrastructure & Capital metric, e.g. funding, power MW, cluster size] Major infrastructure investments surge as TSMC drops $22.6B and Micron commits $25B, heavily backed by federal CHIPS Act grants and private capital.
+  * [Highlight 5: Strategic/Geopolitical shift, e.g. foundry allocation, export restrictions] Four US states have filed joint lawsuits against major American and Chinese AI labs demanding independent safety oversight, signaling an escalation in regulatory scrutiny.
 - [Call-to-Action Link]: "Read the full 24-hour detailed technical analysis here -> https://mjaganmohan343.github.io/AI_Updates_Proj/"
 
 Curated by: MJM
