@@ -1,0 +1,13 @@
+Target Tone: Crisp, executive, highly informative.
+
+- Top Headline of the Day (General AI): [Anthropic's Multi-Agent Reasoning & Model Scrutiny] Legal and internal filings reveal aggressive agentic rollouts colliding with publisher pushback, while architectural audits point to unprecedented multi-step reasoning capabilities.
+- Top Headline of the Day (Semiconductor/VLSI AI): [Chiplet-Based LLM Serving & Foundry Expansion Supercycles] UW-Madison and UC Davis researchers unveil novel chiplet architectures to eliminate memory bottlenecks, while TSMC executes aggressive land acquisitions in Texas ahead of advanced node tax deadlines.
+- Key Performance & Architecture Highlights:
+  * Model/Software metric: 30-second generative video fidelity achieved via Meta’s Muse Video 2; expanded test-time compute loops increasing agentic task accuracy.
+  * Hardware/PPA metric: Ultra-low-power wireless and accelerator SoCs (such as Nordic's nRF54LM20B) pushing baseline power scaling down to sub-milliwatt regimes.
+  * Packaging & Interconnect metric: Advanced 2.5D/3D chiplet interconnects optimized to mitigate bandwidth starvation during high-concurrency LLM KV-cache decoding.
+  * Infrastructure & Capital metric: $45B Nscale Monarch compute campus construction disrupted by partial structural steel collapses, highlighting physical infrastructure bottlenecks for mega-cluster builds.
+  * Strategic/Geopolitical shift: US Bureau of Industry and Security (BIS) expanding strict export controls on critical quantum and advanced semiconductor technologies.
+- [Call-to-Action Link]: "Read the full 24-hour detailed technical analysis here -> https://mjaganmohan343.github.io/AI_Updates_Proj/"
+
+Curated by: MJM
