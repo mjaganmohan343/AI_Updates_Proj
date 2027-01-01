@@ -1,0 +1,18 @@
+Target Tone: Crisp, executive, highly informative.
+
+- Top Headline of the Day (General AI): New York RAISE Act Takes Effect, Mandating 72-Hour Breach Protocols and Triggering Enterprise Shift to On-Premise Weights
+  State-level enforcement now imposes strict compliance audits and a 72-hour reporting window for safety and data anomalies on frontier foundation models operating above $10^{26}$ FLOPs. Concurrently, high-profile data leakage incidents across hosted API providers have accelerated enterprise migration toward private, air-gapped open-weight deployments.
+
+- Top Headline of the Day (Semiconductor/VLSI AI): TSMC and Samsung Enact Concurrent ~10% Advanced Node Price Hikes Amid Severe 2nm/3nm HPC Capacity Squeeze
+  Driven by relentless wafer allocations from hyperscalers and custom ASIC designers, TSMC has instituted up to a 10% tariff on sub-3nm wafers alongside priority HPC surcharges, prompting Samsung Foundry to execute parallel pricing adjustments. The tightening supply underscores unprecedented utilization rates across gate-all-around (GAA) production lines as TSMC accelerates its Phoenix Fab 5 expansion.
+
+- Key Performance & Architecture Highlights:
+  * Model & Reasoning Efficiency: Quantized 70B-class open-weight reasoning models demonstrate 42.8% on SWE-bench Verified at INT4/FP4 precision, slashing token generation costs by 64% against proprietary cloud endpoints.
+  * Transistor & PPA Scaling: TSMC A16 and Intel 18A PDKs demonstrate an 8–10% frequency uplift at iso-power or a 15–20% power reduction, driven by backside power delivery networks (BSPDN) mitigating resistive IR drop by up to 30%.
+  * Packaging & Interconnect Density: High-density CoWoS-L and EMIB packaging achieve bump pitches below 25 µm, pairing 8 to 12 HBM3e/HBM4 stacks to deliver aggregate sustained memory bandwidth exceeding 9.8 TB/s per accelerator socket.
+  * Compute Infrastructure & Capital: Hyperscaler capital allocation intensifies as Oracle initiates negotiations for a $16B debt vehicle dedicated specifically to procurement for next-generation custom AI accelerator clusters.
+  * Foundries & Geopolitics: TSMC breaks ground on Phoenix Fab 5 within its expanded $265B domestic footprint, even as bilateral trade frictions between the US and China escalate around advanced lithography and chemical supply chains.
+
+Read the full 24-hour detailed technical analysis here -> https://mjaganmohan343.github.io/AI_Updates_Proj/
+
+Curated by: MJM
